@@ -1,0 +1,14 @@
+# Datasets (anywhere)
+data/
+*/data/
+**/data/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Env
+.env
